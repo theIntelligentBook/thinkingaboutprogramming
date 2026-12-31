@@ -20,10 +20,9 @@ libraryDependencies ++= Seq(
   "com.wbillingsley" %% "doctacular" % veautifulVersion,
   "com.wbillingsley" %% "scatter" % veautifulVersion,
 
-  // From JitPack. These only need a single %, as they are top-level projects there. They are pinned to a commit, so
-  // that this site only changes version when we choose to.
-  "com.github.wbillingsley" % "lavamaze" % "de67885fed",
-  "com.github.theintelligentbook" % "circuitsup" % "62ecc7545d"
+  // From JitPack. These only need a single %, as they are top-level projects there
+  "com.github.wbillingsley" % "lavamaze" % "master-SNAPSHOT",
+  "com.github.theintelligentbook" % "circuitsup" % "master-SNAPSHOT"
 )
 
 val deployScript = taskKey[Unit]("Copies the fullOptJS script to deployscripts/")
