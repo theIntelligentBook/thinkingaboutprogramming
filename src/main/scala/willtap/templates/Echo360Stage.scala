@@ -17,7 +17,7 @@ def echo360embed(videoId:String, size:(Int, Int)) = {
   )
 }
 
-case class Echo360Stage(videoId:String, size:(Int, Int) = (1600, 960), altLinks:Map[String, String] = Map.empty) extends Challenge.Stage  {
+case class Echo360Stage(videoId:String, size:(Int, Int) = (1680, 960), altLinks:Map[String, String] = Map.empty) extends Challenge.Stage  {
 
   override protected def render = {
     val (width, height) = size

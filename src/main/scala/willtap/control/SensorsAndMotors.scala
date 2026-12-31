@@ -3,7 +3,7 @@ package willtap.control
 import canvasland.{CanvasLand, LineTurtle, Turtle}
 import coderunner.JSCodable
 import com.wbillingsley.veautiful.DiffNode
-import com.wbillingsley.veautiful.html.{<, SVG, VHtmlComponent, VHtmlDiffNode, ^, EventMethods}
+import com.wbillingsley.veautiful.html.{<, SVG, DHtmlComponent, VHtmlDiffNode, ^, EventMethods}
 import com.wbillingsley.veautiful.doctacular.{Challenge, DeckBuilder}
 import com.wbillingsley.wren.Orientation.{East, North}
 import com.wbillingsley.wren.{Circuit, Component, Constraint, ConstraintPropagator, Ground, Junction, LogicInput, NMOSSwitch, Terminal, VoltageSource, Wire}
@@ -16,7 +16,7 @@ import scala.util.Random
 
 object SensorsAndMotors {
 
-  case class PWM() extends VHtmlComponent {
+  case class PWM() extends DHtmlComponent {
 
     private var input:Int = 0
 
@@ -122,7 +122,7 @@ object SensorsAndMotors {
     )
   }
 
-  case class HBridge() extends VHtmlComponent {
+  case class HBridge() extends DHtmlComponent {
 
     given wireCol:Wire.ColouringRule = Wire.voltageColoring
     given nMosCol:NMOSSwitch.ColouringRule = NMOSSwitch.voltageColouring

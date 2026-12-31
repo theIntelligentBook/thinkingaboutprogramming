@@ -2,10 +2,10 @@ package willtap.control
 
 import coderunner.{Codable, CodePlayControls, WorkerCodeRunner}
 import com.wbillingsley.veautiful.DiffNode
-import com.wbillingsley.veautiful.html.{<, VHtmlComponent, ^}
+import com.wbillingsley.veautiful.html.{<, DHtmlComponent, ^}
 import org.scalajs.dom.{Element, Node}
 
-case class DynamicPrefabCodable(name:String)(code: => String, codable:Codable, codeStyle:Option[String] = None, asyncify:Boolean = true) extends VHtmlComponent {
+case class DynamicPrefabCodable(name:String)(code: => String, codable:Codable, codeStyle:Option[String] = None, asyncify:Boolean = true) extends DHtmlComponent {
 
   private val codeRunner = new WorkerCodeRunner(
     ((for { (n, _, f) <- codable.functions() } yield n -> f).toMap),

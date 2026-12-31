@@ -64,7 +64,7 @@ object MicroRatTutorial {
 
 
   val levels = Seq(
-    Level(name = "Introduction", stages = Seq(
+    Level("Introduction")(Seq(
       VNodeStage.twoColumn("MicroRat")(() => Common.markdown(
         s"""These challenges are loosely based on [MicroMouse](https://en.wikipedia.org/wiki/Micromouse), a robotics
            |challenge that has been running since the late 1970s, and the Robotic Bilby Competition, which was a
@@ -153,7 +153,7 @@ object MicroRatTutorial {
           |""".stripMargin
       )
     )),
-    Level(name = "Turning Bumper", stages = Seq(
+    Level("Turning Bumper")(Seq(
       YouTubeStage("mnhsIcB-WO4"),
       mdTask(
         """Now it's your turn. Try implementing the turn function. Then see what angles you need to turn it to to
@@ -176,7 +176,7 @@ object MicroRatTutorial {
           |""".stripMargin
       )
     )),
-    Level(name = "Moving Bumper", stages = Seq(
+    Level("Moving Bumper")(Seq(
       YouTubeStage("2mNgVdMqPo0"),
       mdTask(
         """Your move this time. Implement the move function, and see if you can steer bumper through this fixed maze.
@@ -199,7 +199,7 @@ object MicroRatTutorial {
           |""".stripMargin
       )
     )),
-    Level(name = "Mapping and Routefinding", stages = Seq(
+    Level("Mapping and Routefinding")(Seq(
       VNodeStage.twoColumn("Remember our Jelly Flood")(() => Common.markdown(
         s"""
            |Let's go back to the flood fill algorithm, where we imagine pouring some liquid jelly onto the goal.
@@ -383,7 +383,7 @@ object MicroRatTutorial {
         () => <.div()
       ),
     )),
-    Level(name = "ASSIGNMENT", stages = Seq(
+    Level("ASSIGNMENT")(Seq(
       VNodeStage.twoColumn("Assignment Levels")(() => Common.markdown(
         s"""
            |In the challenge levels, you need to program Bumper to map and solve the maze, go back to the start, and

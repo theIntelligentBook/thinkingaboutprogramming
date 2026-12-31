@@ -28,7 +28,7 @@ given marked:Markup = new Markup({ (s:String) => Marked.parse(s).asInstanceOf[St
   */
 object Common {
 
-  def markdown(s:String) = marked.Fixed(s)
+  def markdown(s:String) = marked.div(s)
 
   /** Circuits Up! Logo */
   def symbol = {

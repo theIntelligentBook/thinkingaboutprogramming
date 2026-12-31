@@ -51,7 +51,7 @@ object SnobotTutorial {
   }
 
   val levels = Seq(
-    Level(name = "Introduction", stages = Seq(
+    Level("Introduction")(Seq(
       VNodeStage.twoColumn("Welcome to the Lava Maze")(() => Common.markdown(
         s"""
            |Let's meet our little game environment.
@@ -169,7 +169,7 @@ object SnobotTutorial {
       ),
     )),
 
-    Level(name = "Algorithms", stages = Seq(
+    Level("Algorithms")(Seq(
       VNodeStage.twoColumn("Algorithms for a changing world...")(() => Common.markdown(
         s"""
            |An *algorithm* is a set of rules that can be used to solve a problem.
@@ -407,7 +407,7 @@ object SnobotTutorial {
 
     )),
 
-    Level(name = "Flood-fill pathfinding", stages = Seq(
+    Level("Flood-fill pathfinding")(Seq(
       VNodeStage.twoColumn("We've reached a dead end...")(() => Common.markdown(
         s"""
            |Unfortunately, our simple homing algorithm doesn't cope very well with dead ends. It happily plunges down
@@ -579,7 +579,7 @@ object SnobotTutorial {
 
     )),
 
-    Level(name = "ASSIGNMENT", stages = Seq(
+    Level("ASSIGNMENT")(Seq(
 
       VNodeStage.twoColumn("Your Assignment: Help Snobot Escape")(() => Common.markdown(
         s"""

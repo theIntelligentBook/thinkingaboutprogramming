@@ -1,7 +1,7 @@
 package willtap.imperativeTopic
 
 import com.wbillingsley.veautiful.{DiffNode, MutableArrayComponent}
-import com.wbillingsley.veautiful.html.{<, SVG, VHtmlComponent, ^}
+import com.wbillingsley.veautiful.html.{<, SVG, DHtmlComponent, ^}
 import com.wbillingsley.veautiful.doctacular.{Challenge, DeckBuilder}
 import com.wbillingsley.veautiful.templates.ScatterPlot
 import org.scalajs.dom
@@ -189,7 +189,7 @@ object ImpossibleThings {
 
 
 
-  object Particles extends VHtmlComponent {
+  object Particles extends DHtmlComponent {
 
     val width = 640
 
