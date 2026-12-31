@@ -23,7 +23,7 @@ object TurtleTutorial {
             |
             |Initially, just write it out longhand. Then, try putting it into a C-style for-loop.
             |
-            |If you need them, there are crib notes on the next page. You can go forward and back between exercises at any time using the navigation on the right.
+            |If you need them, there are crib notes on the next page. You can go forward and back between exercises at any time using the navigation on the left.
             |""".stripMargin),
       ),
       JSCodable(CanvasLand("drawASquare")(
@@ -66,7 +66,7 @@ object TurtleTutorial {
   }
 
   val levels = Seq(
-    Level(name = "Introduction", stages = Seq(
+    Level("Introduction")(Seq(
       VNodeStage.twoColumn("Turtle Graphics")(() => Common.markdown(
         s"""
           |Let's meet our turtle graphics environment.
@@ -134,7 +134,7 @@ object TurtleTutorial {
                   |Then, try changing your program to use a <a target="_blank" href="${site.router.path(site.DeckRoute("commandsAndFunctions", 18))}">while loop</a>.
                   |Then, try changing your program to use a <a target="_blank" href="${site.router.path(site.DeckRoute("commandsAndFunctions", 19))}">C-style for-loop</a>.
                   |
-                  |If you need them, there are crib notes on the next page. You can go forward and back between exercises at any time using the navigation on the right.
+                  |If you need them, there are crib notes on the next page. You can go forward and back between exercises at any time using the navigation on the left.
                   |""".stripMargin),
       VNodeStage.twoColumn("Drawing Shapes")(
         () => Common.markdown(
@@ -195,7 +195,7 @@ object TurtleTutorial {
           |robotic smiley face (probably with square eyes because we haven't done circles yet!)
           |""".stripMargin)
     )),
-    Level("Functions", Seq(
+    Level("Functions")(Seq(
       VNodeStage.twoColumn("Reusable code - functions")(
         () => Common.markdown(
           """
@@ -316,7 +316,7 @@ object TurtleTutorial {
         )),
       ),
     )),
-    Level("Optional parameters", Seq(
+    Level("Optional parameters")(Seq(
       mdTask(
         """## A circle function
           |
@@ -419,7 +419,7 @@ object TurtleTutorial {
         )),
       ),
     )),
-    Level("Calling yourself", Seq(
+    Level("Calling yourself")(Seq(
       VNodeStage.twoColumn("Functions that call themselves - Recursion")(
         () => Common.markdown(
           """So far, we've written some functions that call other functions such as `left(90)` and `forward(100)`.

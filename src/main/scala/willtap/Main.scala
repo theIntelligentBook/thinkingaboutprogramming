@@ -26,6 +26,10 @@ object Main {
     val n = dom.document.getElementById("render-here")
     n.innerHTML = ""
 
+    // Veautiful 0.4 lays slides out as a column. These decks were written for 0.3, which used a row. (It affects slides
+    // whose content relies on filling the slide's height.)
+    VSlides.defaultTheme.addRules("flex-direction: row;")
+
     import site.given
     site.toc = site.Toc(
       "Home" -> site.HomeRoute,

@@ -93,67 +93,24 @@ svg {
 
 
 /*
- * Veautiful - Challenge layout
+ * Veautiful - Challenge colours
+ *
+ * The layout comes from Challenge.defaultTheme in Veautiful. These variables give it this site's colours.
  */
-
-/*
- * Layout stuff
- */
-
-
 :root {
     --challenge-header-height: 50px;
     --challenge-header-fontsize: 26px;
     --challenge-header-background: #444;
     --challenge-header-color: white;
+    --challenge-nav-background: white;
+    --challenge-nav-border: 1px solid lightgrey;
+    --challenge-divider: 1px solid lightgrey;
+    --challenge-active-background: #7d5177;
+    --challenge-accent: #7d5177;
+    --challenge-stage-active-color: cadetblue;
 
     --challenge-header-icon-bg: #d1e7b5;
     --challenge-header-icon-bg-hover: #aed083;
-}
-
-.challenge-wrapper {
-    display: grid;
-    grid-template-columns: 1fr 320px;
-    grid-template-rows: var(--challenge-header-height) 1fr 70px;
-    height: 100%;
-}
-
-.challenge-wrapper .challenge-header {
-    grid-column-start: 1;
-    grid-column-end: 2;
-    grid-row-start: 1;
-    border-bottom: 1px solid lightgrey;
-    background: var(--challenge-header-background);
-    color: var(--challenge-header-color);
-}
-
-.challenge-wrapper .challenge {
-    grid-column-start: 1;
-    grid-row-start: 2;
-}
-
-.challenge-wrapper .stage-progress {
-    grid-column-start: 2;
-    grid-row-start: 2;
-    grid-row-end: 4;
-    border-left: 1px solid lightgrey;
-    height: 100%;
-}
-
-.challenge-wrapper .countdown-box {
-    border-left: 1px solid lightgrey;
-    border-bottom: 1px solid lightgrey;
-    grid-column-start: 2;
-    grid-row-start: 1;
-    background: var(--challenge-header-background);
-}
-
-.challenge-wrapper .page-controls {
-    grid-column-start: 2;
-    grid-row-start: 3;
-    text-align: center;
-    padding: 10px;
-    border-left: 1px solid lightgray;
 }
 
 .split2 {
@@ -180,11 +137,6 @@ svg {
  * Progress block
  */
 
-.stage-progress .progress-level {
-    padding: 10px;
-    border-bottom: 1px solid lightgray;
-}
-
 .stage-progress .progress-level a {
     color: inherit;
     text-decoration: none;
@@ -201,16 +153,12 @@ svg {
 
 .stage-progress .progress-level.level-active {
     color: white;
-    background-color: #7d5177;
 }
 
 .stage-progress .level-name {
     font-family: 'Michroma', sans-serif;
 }
 
-.stage-progress .progress-level a.stage-link.stage-active {
-    color: cadetblue;
-}
 .stage-progress .progress-level a.stage-link.complete {
     color: goldenrod;
 }
@@ -245,6 +193,7 @@ svg {
     border-right: 2px solid white;
     float: left;
     width: 72px;
+    height: var(--challenge-header-height);
 }
 .challenge-header .home-link:hover {
     background-color: var(--challenge-header-icon-bg-hover);

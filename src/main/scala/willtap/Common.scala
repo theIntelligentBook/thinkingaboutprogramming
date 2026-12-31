@@ -21,14 +21,18 @@ import scala.scalajs.js.annotation._
 object Marked extends js.Object:
   def parse(s:String):String = js.native
 
-given marked:Markup = new Markup({ (s:String) => Marked.parse(s).asInstanceOf[String] })
+given marked:Markup = new Markup({ (s:String) => Marked.parse(s).asInstanceOf[String] }) {
+  // In Veautiful 0.4, a markdown slide's content is placed directly in the slide, which is a flexbox. That ignores floats,
+  // and stops margins collapsing. These decks were written for 0.3, so put the content in a div, as it did.
+  override def apply(data:String) = div(data)
+}
 
 /**
   * Common UI components to all the views
   */
 object Common {
 
-  def markdown(s:String) = marked.Fixed(s)
+  def markdown(s:String) = marked.div(s)
 
   /** Circuits Up! Logo */
   def symbol = {

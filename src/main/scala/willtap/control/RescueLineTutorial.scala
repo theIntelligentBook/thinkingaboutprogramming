@@ -93,7 +93,7 @@ object RescueLineTutorial {
 
 
   val levels = Seq(
-    Level(name = "Introduction", stages = Seq(
+    Level("Introduction")(Seq(
       VNodeStage.twoColumn("Rescue Line")(() => Common.markdown(
         s"""
           |These exercises are loosely inspured by RoboCup Junior's Rescue Line competition.
@@ -394,7 +394,7 @@ object RescueLineTutorial {
         () => <.div()
       ),
     )),
-    Level(name = "ASSIGNMENT Set 1", stages = Seq(
+    Level("ASSIGNMENT Set 1")(Seq(
       mdTask(
         """#### Set 1, Stage 1
           |
@@ -500,7 +500,7 @@ object RescueLineTutorial {
         end(2, 0, FACING_NORTH, ctx)
       }
     )),
-    Level(name = "ASSIGNMENT Set 2", stages = Seq(
+    Level("ASSIGNMENT Set 2")(Seq(
       mdTask(
         """#### Set 2, Stage 1
           |
